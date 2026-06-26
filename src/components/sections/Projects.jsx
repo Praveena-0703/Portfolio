@@ -368,15 +368,13 @@ export default function Projects() {
                 </p>
 {activeProject.title === "NeuroFit" && (
   <div className="mb-6">
-    <a
+    <Button
+      variant="primary"
       href="http://52.65.212.2/dashboard"
       target="_blank"
-      rel="noopener noreferrer"
     >
-      <Button variant="primary">
         Live Dashboard
       </Button>
-    </a>
   </div>
 )}
                 {/* Playable Game if Tic-Tac-Toe */}
