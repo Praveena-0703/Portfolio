@@ -366,7 +366,19 @@ export default function Projects() {
                 <p className="font-sans text-xs text-ink-secondary mb-6 font-light max-w-xl leading-relaxed">
                   {activeProject.description}
                 </p>
-
+{activeProject.title === "NeuroFit" && (
+  <div className="mb-6">
+    <a
+      href="http://52.65.212.2/dashboard"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <Button variant="primary">
+        Live Dashboard
+      </Button>
+    </a>
+  </div>
+)}
                 {/* Playable Game if Tic-Tac-Toe */}
                 {activeProject.id === 'tic-tac-toe' ? (
                   <div className="w-full flex flex-col items-center justify-center p-6 mb-8 rounded-xl bg-white/[0.02] border border-white/[0.06] shadow-deep">
